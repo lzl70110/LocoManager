@@ -22,3 +22,4 @@ System for managing locomotives, repairs and daily operations.
 
 ## Solution structure
 See `ARCHITECTURE.md`.
+

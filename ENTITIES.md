@@ -93,3 +93,4 @@ This document lists all domain entities used in LocoManager.
 - Shift
 - ShiftCode
 - AuditAction
+
